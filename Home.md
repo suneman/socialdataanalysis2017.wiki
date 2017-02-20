@@ -14,3 +14,6 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 * [Week 3: Let the data science begin](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2017/blob/master/lectures/Week3.ipynb). This week we'll be getting into the principles of machine learning, while starting to get to know the dataset. The lecture will feature an overview of fundamentals of machine learning (videos), and we'll (_finally_) start working on getting to know the dataset we'll be crunching over the next few weeks.
   - Reading: *Data Science from Scratch* Chapter 9-12
+
+* [Week 4: Regression - Linear, Multiple, and Logistic](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2017/blob/master/lectures/Week4.ipynb). We start with working on KNN. Then move on to regression models. Regression models are powerful and highly useful. We go over the theory behind regression and use regression to predict crimes!
+  - Reading: *Data Science from Scratch* Chapter 12, 14-16
