@@ -3,8 +3,8 @@ This page contains information about the assignments.
 One important thing is (of course) when the various assignments are due. Below is an overview
 * Assignment 1
   - *Posted*: During lecture 4.
-  - *Due*: 
-  - *Peergrading due*: 
+  - *Due*: Monday Februrary 27th, 2017 at 23:55
+  - *Peergrading due*: Monday March 6th, 2017 at 23:55
 * Assignment 2
   - *Posted*: During lecture 8.
   - *Due*: 
