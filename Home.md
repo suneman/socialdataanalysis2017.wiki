@@ -21,3 +21,6 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 * [Week 4: Regression - Linear, Multiple, and Logistic](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2017/blob/master/lectures/Week4.ipynb). We start with working on KNN. Then move on to regression models. Regression models are powerful and highly useful. We go over the theory behind regression and use regression to predict crimes!
   - Reading: *Data Science from Scratch* Chapter 12, 14-16
+
+* [Week 5: Decision trees and Clustering](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2016/blob/master/lectures/Week5.ipynb). We're getting to the end of the machine learning part of the class, and it feels like we've only gotten started. But don't worry - you've learned a **lot** during these past weeks, and you now have the skill set to learn the rest of the awesome methods/algorithms from the book on your own if you need to. Anyway - today we'll be working with some very useful methods: Decision trees and clustering, and next week we'll keep working with data but get started on visualization.
+  - Reading: *Data Science from Scratch* Chapter 17,19
