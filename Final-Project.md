@@ -29,7 +29,7 @@ So what can you do with Open Data? For inspiration, I recommend you sit down and
 
 #### Project Assignment A 
 
-The first part of the final project is a 5 minute movie, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can steal your ideas (and you can steal ideas from them). The movie must contain the following
+The first part of the final project is a 3 minute movie, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can steal your ideas (and you can steal ideas from them). The movie must contain the following
 
 * An explanation of the central idea behind your final project (which city, what is the idea? which datasets do you need to explore the idea?, why is it interesting?)
 * An outline on the elements you'll need to get to your goal. 
