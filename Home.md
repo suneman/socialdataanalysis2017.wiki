@@ -30,3 +30,6 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 * [Week 7: Data Visualization Part II](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2017/blob/master/lectures/Week7.ipynb). It's all about more D3. This time we'll be visualizing data from SFPD and learning more about the anatomy of a visualization.
   - Reading: *Interactive Data Visualization* Chapter 6-9
+
+* [Week 8:  Data Visualization Part III](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2017/blob/master/lectures/Week8.ipynb). Not much to say today. After reading chapter 10-12, you guys are officially pro-level visualizers - all you need now is practice, practice, practice, practice, and then more practice. And I also recommend checking out the lectures on visualization: today's videos tie together many lessons from the two previous lectures ... and also have some examples of _bad_ visualizations. 
+  - Reading: *Interactive Data Visualization* Chapter 10-12
