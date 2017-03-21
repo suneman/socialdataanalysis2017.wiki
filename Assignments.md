@@ -51,4 +51,4 @@ Since we're working with D3, your second assignment will be a website featuring 
 
 * **The main hand-in is a link to a GitHub repo.** The repo should contain the source code to your website - and grading will be based on the commit with a timestamp corresponding to handin time.
 * You must also have a live version of the code. You can either use [bl.ocks.org](http://bl.ocks.org) (you played around the concept during Lecture 7) or a standard website (like the one you created for Lecture 6).
-* **Put a link to your bl.ocks.org/website in the github repo's README.
+* **Put a link to your bl.ocks.org/website in the github repo's README.**
