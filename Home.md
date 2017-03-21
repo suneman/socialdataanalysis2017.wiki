@@ -7,7 +7,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 **Assignments**
 
 * Assignment 1 is available [**here**](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2017/blob/master/assignments/Assignment1.ipynb).
-* Assignment 2 will be available [**here**](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2017/blob/master/assignments/Assignment2.ipynb).
+* Assignment 2 will be available [**here**](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2017/master/assignments/Assignment2.ipynb).
 
 **Exercises**
 
