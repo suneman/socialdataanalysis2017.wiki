@@ -7,15 +7,12 @@ One important thing is (of course) when the various assignments are due. Below i
   - *Peergrading due*: Monday March 6th, 2017 at 23:55
 * Assignment 2
   - *Posted*: During lecture 8.
-  - *Due*: 
-  - *Peergrading due*: 
+  - *Due*: Monday March 27th, 2017 at 23:55.
+  - *Peergrading due*: Monday April 3rd, 2017 at 23:55
 
 ## Assignment 1 & 2
 
-The lectures in this class run over 8 weeks. Each week, we will post a number of **exercises**. After a set of lectures, we will post an **assignment**. The assignment is a subset of the _exercises_. This means that, _if you solve the exercises each week, the assignments will be easy_. Since Assignments 1 and 2 will be written reports (IPython notebooks), summarizing the work contained in exercises preceding it. 
-
-* Assignment 1 is available [**here**](). (**_see details regarding Formalia below_**) 
-* Assignment 2 is available [**here**](). (**_see details regarding Formalia below_**) 
+The lectures in this class run over 8 weeks. Each week, we will post a number of **exercises**. After a set of lectures, we will post an **assignment**. The assignment is a subset of the _exercises_. This means that, _if you solve the exercises each week, the assignments will be easy_. Since Assignments 1 and 2 will be written reports (an IPython notebook, website), summarizing the work contained in exercises preceding it. 
 
 ### Groups
 
@@ -25,7 +22,7 @@ The lectures in this class run over 8 weeks. Each week, we will post a number of
 * All group members should be familiar with every aspect of the assignment. That means, that you can split up the writing, etc, but everyone in the group should be able to solve every exercise. If there's an exercise that you can't solve, talk to your fellow group members, the professor, or one of the TAs about how it's done ... otherwise, you will be missing out.
 * It is possible to have fewer than 3 group members, but we judge all reports the same, so being 3 in a group decreases the amount of writing you have to do.
 
-### Formalia regarding assignment 1-2
+### Formalia regarding assignment 1
 
 _We will be grading your .ipynb file, it should be uploaded via [http://peergrade.io/](http://peergrade.io/)_
 
@@ -47,3 +44,11 @@ _We will be grading your .ipynb file, it should be uploaded via [http://peergrad
 * Format your plots properly. Axes must be labeled, make sure there's text explaining the figure, use `%matplotlib inline`, etc.
 * Make sure that you use references when they're needed and follow academic standards.
 * Be precise, write in objective language (avoid: "I think ...", "In my opinon...", etc) - if you make an observation, support it with data.
+
+### Formalia regarding Assignment 2
+
+Since we're working with D3, your second assignment will be a website featuring visualizations. Since you could potentially change a website anytime, we require the following
+
+* **The main hand-in is a link to a GitHub repo.** The repo should contain the source code to your website - and grading will be based on the commit with a timestamp corresponding to handin time.
+* You must also have a live version of the code. You can either use [bl.ocks.org](http://bl.ocks.org) (you played around the concept during Lecture 7) or a standard website (like the one you created for Lecture 6).
+* **Put a link to your bl.ocks.org/website in the github repo's README.
